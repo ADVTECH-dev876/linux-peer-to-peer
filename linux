@@ -1,1 +1,103 @@
-is
+Linux Commands Handbook (Beginner → Pro)
+
+1. Basic Commands (Beginner)
+`pwd` → Show current directory
+`ls` → List files
+`ls -l` → Long listing (permissions, size, date)
+`ls -a` → Show hidden files
+`cd /path` → Change directory
+`cd ..` → Go up one level
+`clear` → Clear terminal screen
+`whoami` → Show current user
+
+
+2. File & Directory Management
+`touch file.txt` → Create empty file
+`mkdir folder` → Create directory
+`mkdir -p dir1/dir2` → Create nested directories
+`rm file.txt` → Delete file
+`rm -r folder` → Delete folder
+`cp file1 file2` → Copy file
+`cp -r dir1 dir2` → Copy directory
+`mv old new` → Rename/move file or folder
+
+
+3. Viewing & Editing Files
+`cat file.txt` → Show file content
+`less file.txt` → View large file page by page
+`head file.txt` → First 10 lines
+`tail file.txt` → Last 10 lines
+`nano file.txt` → Edit file with Nano
+`vim file.txt` → Edit file with Vim
+
+
+4. User & Permission Management
+`who` → Logged-in users
+`id` → Show user & group info
+`sudo command` → Run as superuser
+`chmod 755 file` → Change permissions
+`chown user:group file` → Change owner
+
+
+5. Process Management
+`ps` → Show processes
+`ps aux` → Show all processes
+`top` → Real-time process monitoring
+`htop` → Interactive process manager
+`kill PID` → Kill process by PID
+`killall name` → Kill process by name
+
+
+6. Networking
+`ping google.com` → Test connection
+`ifconfig` / `ip a` → Show IP address
+`netstat -tuln` → Show open ports
+`curl url` → Fetch URL content
+`wget url` → Download file
+
+
+7. Package Management
+**Debian/Ubuntu**
+`sudo apt update` → Refresh packages
+`sudo apt upgrade` → Upgrade packages
+`sudo apt install pkg` → Install package
+`sudo apt remove pkg` → Remove package
+**RedHat/Fedora**
+`sudo dnf install pkg`
+`sudo yum install pkg`
+**Arch**
+`sudo pacman -S pkg`
+
+
+8. System Management
+`df -h` → Disk usage
+`du -sh folder` → Size of folder
+`free -h` → Memory usage
+`uptime` → System uptime
+`uname -a` → System info
+`hostname` → Show hostname
+`reboot` → Restart system
+`shutdown now` → Shutdown system
+
+
+9. Advanced (Pro Level)
+`find / -name file.txt` → Find files
+`grep "word" file.txt` → Search in files
+`grep -r "word" /dir` → Search recursively
+`tar -czvf file.tar.gz dir` → Compress
+`tar -xzvf file.tar.gz` → Extract
+`ssh user@host` → Remote login
+`scp file user@host:/path` → Secure copy
+`rsync -av source dest` → Sync files
+`cron` → Schedule tasks
+`journalctl -xe` → View logs
+
+
+10. Super Pro (For Power Users)
+`sed` → Stream editor (replace text in files)
+`awk` → Process structured text/data
+`xargs` → Run commands on multiple files
+`tmux` → Terminal multiplexer
+`docker ps` / `docker run` → Containers
+`systemctl status service` → Check service
+`iptables` / `ufw` → Firewall management
